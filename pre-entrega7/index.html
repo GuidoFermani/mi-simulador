@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Academia Deportiva | Gestión de Jugadores</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>Academia Deportiva</h1>
+            <p>Gestión y administración de jugadores</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="panel">
+            <h2>Registrar nuevo jugador</h2>
+            <p class="section-description">
+                Completá los datos para incorporar un jugador a la academia.
+            </p>
+
+            <form id="form-jugador">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre del jugador</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            placeholder="Ej: Juan Pérez"
+                            required
+                            maxlength="50"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edad">Edad</label>
+                        <input
+                            type="number"
+                            id="edad"
+                            placeholder="Ej: 15"
+                            min="1"
+                            max="100"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="posicion">Posición</label>
+                        <select id="posicion" required>
+                            <option value="">Seleccionar posición</option>
+                            <option value="Base">Base</option>
+                            <option value="Escolta">Escolta</option>
+                            <option value="Alero">Alero</option>
+                            <option value="Ala-Pivot">Ala-Pivot</option>
+                            <option value="Pivot">Pivot</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    + Agregar jugador
+                </button>
+
+            </form>
+
+            <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="players-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Jugadores de la academia</h2>
+                    <p class="section-description">
+                        Consultá, buscá y administrá los jugadores registrados.
+                    </p>
+                </div>
+
+                <span id="contador" class="counter">0 jugadores</span>
+            </div>
+
+            <div class="search-box">
+                <label for="busqueda">Buscar jugador</label>
+                <input
+                    type="search"
+                    id="busqueda"
+                    placeholder="Escribí un nombre para buscar..."
+                >
+            </div>
+
+            <div id="contenedor-jugadores" class="players-grid">
+                <!-- Los jugadores se generan dinámicamente desde JavaScript -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Simulador de Academia Deportiva</p>
+    </footer>
+
+</body>
+</html>

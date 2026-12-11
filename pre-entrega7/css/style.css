@@ -1,0 +1,271 @@
+/* ========================================
+   ESTILOS GENERALES
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.header {
+    background-color: #12345a;
+    color: #ffffff;
+    padding: 35px 0;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #cbdff5;
+}
+
+/* ========================================
+   FORMULARIO
+======================================== */
+
+.panel {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    margin-bottom: 35px;
+}
+
+.panel h2,
+.players-section h2 {
+    color: #12345a;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label,
+.search-box label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #38bdf8;
+    border-color: #0284c7;
+}
+
+/* ========================================
+   BOTONES
+======================================== */
+
+.btn {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background-color: #0284c7;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #0369a1;
+}
+
+.btn-delete {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    padding: 9px 14px;
+}
+
+.btn-delete:hover {
+    background-color: #fecaca;
+}
+
+/* ========================================
+   MENSAJES
+======================================== */
+
+.mensaje {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.mensaje.success {
+    color: #15803d;
+}
+
+.mensaje.error {
+    color: #b91c1c;
+}
+
+/* ========================================
+   LISTADO DE JUGADORES
+======================================== */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.counter {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.search-box {
+    max-width: 450px;
+    margin-bottom: 25px;
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.players-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.player-card {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #0284c7;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    animation: aparecer 0.3s ease;
+}
+
+.player-card h3 {
+    color: #12345a;
+    margin-bottom: 12px;
+}
+
+.player-card p {
+    color: #475569;
+    margin-bottom: 5px;
+}
+
+.player-card .btn-delete {
+    margin-top: 15px;
+}
+
+.empty-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 30px;
+    background-color: #ffffff;
+    color: #64748b;
+    border-radius: 10px;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.footer {
+    margin-top: 50px;
+    padding: 22px;
+    text-align: center;
+    background-color: #12345a;
+    color: #ffffff;
+}
+
+/* ========================================
+   ANIMACION
+======================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+    .form-grid,
+    .players-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+}
